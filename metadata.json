@@ -1,0 +1,6 @@
+{
+  "name": "VYRA — AI Personal Stylist",
+  "description": "Wear Your Expression. Organize the clothes you already own, receive AI-curated outfit recommendations tailored to every occasion, refine looks in natural language, and preview garments with Clothzy virtual try-on.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
